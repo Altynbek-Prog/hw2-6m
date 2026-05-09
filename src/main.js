@@ -1,7 +1,7 @@
 import axios from "axios";
 import { useQuery } from "@tanstack/react-query";
 
-function App() {
+function Main() {
   const getTodos = async () => {
     const response = await axios.get(
       "https://jsonplaceholder.typicode.com/todos"
@@ -36,4 +36,4 @@ function App() {
   );
 }
 
-export default App;
+export default Main;
